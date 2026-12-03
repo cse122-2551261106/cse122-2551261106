@@ -1,0 +1,42 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  min-height: 100vh;
+}
+.baiviet {
+  margin: auto;
+  background-color: rgba(255, 255, 255, 0.95);
+  width: 820px;
+  border-radius: 10px;
+  padding: 28px;
+}
+.sapo {
+  background-color: #0b3d5c;
+  color: #ffffff;
+  font-style: italic;
+  padding: 14px 18px;
+  border-radius: 6px;
+}
+.than-bai {
+  color: #0b3d5c;
+  text-align: justify;
+}
+img {
+  float: right;
+  width: 260px;
+  margin-left: 20px;
+  margin-bottom: 40px;
+  border-radius: 6px;
+}
+h1 {
+  text-align: center;
+  color: #0b3d5c;
+}
+.than-bai::first-letter {
+  color: #0b3d5c;
+  font-size: 3rem;
+  padding: 0.1rem 0.4rem 0 0;
+  float: left;
+  font-weight: bold;
+  line-height: 0 85;
+}
