@@ -1,0 +1,163 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333333;
+  padding: 24px;
+}
+
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+}
+
+/* Cột trái */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d47a1);
+  color: #ffffff;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: left;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #1565C0;
+  font-size: 36px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.ho-ten {
+  font-size: 22px;
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.chuc-danh {
+  font-size: 14px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.thong-tin-lien-he {
+  width: 100%;
+}
+
+.thong-tin-lien-he h2 {
+  font-size: 15px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.thong-tin-lien-he ul {
+  list-style: none;
+}
+
+.thong-tin-lien-he li {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.thong-tin-lien-he i {
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* Cột phải */
+.cot-phai {
+  background-color: #ffffff;
+  padding: 28px 24px;
+}
+
+.muc-cv {
+  margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+  margin-bottom: 0;
+}
+
+.cot-phai h3 {
+  color: #1565C0;
+  font-size: 18px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e3f2fd;
+}
+
+.cot-phai p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.dong-hoc-van {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* Danh sách kỹ năng dạng viên thuốc (border-radius: 999px) */
+.ds-ky-nang {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background-color: #e3f2fd;
+  color: #1565C0;
+  font-size: 13px;
+  font-weight: bold;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+/* Danh sách liên kết */
+.ds-lien-ket {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.ds-lien-ket a {
+  color: #1565C0;
+  font-size: 14px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.ds-lien-ket a:hover {
+  text-decoration: underline;
+}
+.links .dot {
+  margin: 0 6px;
+  color: #1565C0;
+  text-decoration: none;
+}
