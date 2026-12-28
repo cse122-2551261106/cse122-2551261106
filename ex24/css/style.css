@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+.pricing-wrap {
+  width: 100%;
+  max-width: 980px;
+  background-color: #f8fafc;
+  border-radius: 18px;
+  padding: 32px 28px 40px;
+  box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+}
+
+.pricing-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.pricing-header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+  color: #0f172a;
+}
+
+.pricing-header p {
+  margin: 0;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.plans {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 26px 22px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.plan.hot {
+  border: 2px solid #4f46e5;
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(79, 70, 229, 0.22);
+}
+
+.tag {
+  display: inline-block;
+  background-color: #eef2ff;
+  color: #4338ca;
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-bottom: 12px;
+}
+
+.plan-name {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1.1;
+  margin-bottom: 18px;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.features {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 11px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  transition:
+    background-color 0.2s ease,
+    transform 0.15s ease;
+}
+
+.btn:hover {
+  background-color: #e2e8f0;
+}
+
+.btn-primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #4338ca;
+}
+
+@media (max-width: 768px) {
+  .plans {
+    grid-template-columns: 1fr;
+  }
+
+  .plan.hot {
+    transform: none;
+  }
+}
